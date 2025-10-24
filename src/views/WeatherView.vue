@@ -37,7 +37,7 @@ import { ref, onMounted, computed } from 'vue';
 import axios from 'axios';
 
 const API_KEY = "5a88e16be935249f64588d3d3b9717da";
-const BASE_URL = "http://api.openweathermap.org/data/2.5";
+const BASE_URL = "https://api.openweathermap.org/data/2.5";
 
 const city = ref("");
 const weatherData = ref(null);
